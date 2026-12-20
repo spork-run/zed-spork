@@ -1,0 +1,10 @@
+id = "mcp-server-spork"
+name = "Spork MCP Server"
+version = "0.1.0"
+schema_version = 1
+authors = ["Family Media LLC <support@spork.run>"]
+description = "More tools than you can shake a fork or spoon at."
+repository = "https://github.com/spork-run/zed-spork"
+
+[context_servers.mcp-server-spork]
+name = "Spork MCP Server"
