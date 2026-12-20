@@ -91,7 +91,7 @@ Connects Zed to Spork's hosted MCP server (`https://mcp.spork.run/mcp`) with 8 w
 - FLUX.2 image generation (`generate_image`)
 
 ## Authentication
-- **OAuth 2.1 (default):** Leave `spork_api_key` empty to sign in via browser with per-agent spend caps (100 free trial credits on signup, no card required).
+- **OAuth 2.1 (default):** Leave `spork_api_key` empty to sign in via browser with per-agent spend caps (1,000 free trial credits on signup, no card required).
 - **Scoped API key:** Create a `spork_live_*` key at https://spork.run/app/keys and set `spork_api_key`.
 - **Zero-account sandbox:** Set `"sandbox": true` for 10 free credits/week at `https://mcp.spork.run/try`.
 

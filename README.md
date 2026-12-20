@@ -15,7 +15,7 @@ Official [Zed](https://zed.dev) extension connecting Zed's Agent Panel to [Spork
 
 ## Configuration
 
-By default, the extension connects to `https://mcp.spork.run/mcp` via OAuth 2.1 (100 free trial credits on signup, no card required, with per-agent tool allowlists and spend caps).
+By default, the extension connects to `https://mcp.spork.run/mcp` via OAuth 2.1 (1,000 free trial credits on signup, no card required, with per-agent tool allowlists and spend caps).
 
 Optionally configure a scoped API key or the zero-account sandbox in Zed's `settings.json`:
 
